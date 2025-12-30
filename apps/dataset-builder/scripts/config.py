@@ -1,0 +1,5 @@
+RAW_DATA_DATASET = 'besirovic/hadith-ai-raw-data'
+CLEAN_DATA_DATASET = 'besirovic/hadith-ai'
+RAW_DATA_PATH = './data/raw'
+PARSED_DATA_PATH = './data/parsed'
+CLEAN_DATA_PATH = './data/clean'
