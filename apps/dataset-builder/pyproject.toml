@@ -1,0 +1,17 @@
+[project]
+name = "hadith-ai-data-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.4.2",
+    "docling>=2.66.0",
+    "huggingface-hub>=0.36.0",
+    "numpy<2",
+    "pdfplumber>=0.11.8",
+]
+[tool.uv]
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+]
